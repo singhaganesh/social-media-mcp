@@ -1,0 +1,14 @@
+{
+  "name": "socialkit",
+  "displayName": "SocialKit",
+  "version": "0.3.0",
+  "description": "Social media MCP tools and slash commands for LinkedIn, Instagram, Facebook, Threads and X.",
+  "author": {
+    "name": "singhaganesh",
+    "url": "https://github.com/singhaganesh"
+  },
+  "homepage": "https://github.com/singhaganesh/social-media-mcp",
+  "repository": "https://github.com/singhaganesh/social-media-mcp",
+  "license": "MIT",
+  "keywords": ["social-media", "mcp", "linkedin", "instagram", "facebook", "threads"]
+}

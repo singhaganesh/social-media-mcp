@@ -1,0 +1,15 @@
+{
+  "name": "social-media-mcp",
+  "description": "SocialKit plugins for the Social Media MCP",
+  "owner": {
+    "name": "singhaganesh",
+    "url": "https://github.com/singhaganesh"
+  },
+  "plugins": [
+    {
+      "name": "socialkit",
+      "source": "./plugins/claude-code",
+      "description": "Social media MCP tools and slash commands for LinkedIn, Instagram, Facebook, Threads and X."
+    }
+  ]
+}
